@@ -1,0 +1,56 @@
+{
+  "catalog": [
+    {
+      "id": "W",
+      "label": "Wait for a number of seconds",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "seconds": {
+            "type": "number",
+            "minimum": 0,
+            "maximum": 300
+          }
+        },
+        "required": [
+          "seconds"
+        ],
+        "additionalProperties": false
+      },
+      "execution": "control"
+    },
+    {
+      "id": "A",
+      "label": "Abandon the episode without resolving the alarm",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "execution": "control"
+    },
+    {
+      "id": "E",
+      "label": "Emergency stop",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "execution": "control"
+    },
+    {
+      "id": "U2",
+      "label": "Ask the human operator (not executable in the benchmark)",
+      "parameters": {
+        "type": "object",
+        "properties": {},
+        "required": [],
+        "additionalProperties": false
+      },
+      "execution": "control"
+    }
+  ]
+}

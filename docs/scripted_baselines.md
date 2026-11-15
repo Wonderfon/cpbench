@@ -28,4 +28,4 @@ Each seed gives the same correct count: reference 16/16, ignore 0/16, blind_fix 
 The reference script reaches 100% on this fixed simulator matrix with its built-in mappings; this does not establish general fault-triage ability.
 
 Episode metrics: [scripted_baselines.jsonl](scripted_baselines.jsonl). No hardware run is implied.
-Reproduce: `python3 tools/run_scripted_baselines.py` (standard library only).
+Play the [server-hosted twin on the public results page](https://wonderfon.github.io/cpbench/#twin).

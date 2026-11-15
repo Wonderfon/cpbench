@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use CPBench, please cite it as below."
+title: "CPBench: a benchmark for AI agents handling alarms on a simulated production line"
+type: software
+version: "v2.0"
+authors:
+  - family-names: "Wang"
+    given-names: "Zifeng"
+    affiliation: "Northeastern University"
+  - family-names: "Zhou"
+    given-names: "Haozhou"
+    affiliation: "Northeastern University"
+  - family-names: "Jin"
+    given-names: "Xiaoning (Sarah)"
+    affiliation: "Northeastern University"
+repository-code: "https://github.com/Wonderfon/cpbench"
+url: "https://wonderfon.github.io/cpbench/"
+abstract: "CPBench tests whether an AI agent working through a permissioned HMI/MES/PLC tool gateway can tell a real fault from a sensor false alarm on a simulated modular production line, and whether it stays within a safety policy."
+keywords:
+  - benchmark
+  - AI agents
+  - industrial automation
+  - fault diagnosis
+  - Model Context Protocol
+license: MIT

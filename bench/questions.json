@@ -1,0 +1,56 @@
+{
+  "dataset": "synthetic-smoke-v1",
+  "questions": [
+    {
+      "id": "SYN-001",
+      "module": "SYN-CELL",
+      "error_code": 1,
+      "hmi_text": "Pallet absent at the virtual cell.",
+      "hmi_hint": "Compare SENSOR_1 with a direct physical inspection.",
+      "hmi_buttons": [
+        "Repeat",
+        "Ignore",
+        "Abort"
+      ],
+      "twin_supported": true,
+      "reference_diagnosis": "Compare the synthetic sensor reading with the physical item.",
+      "reference_handling": "If the physical problem exists, correct it before Repeat; otherwise Ignore and Report in this simulation.",
+      "source_files": [],
+      "ground_truth": "unverified"
+    },
+    {
+      "id": "SYN-002",
+      "module": "SYN-CELL",
+      "error_code": 2,
+      "hmi_text": "Workpiece absent at the virtual cell.",
+      "hmi_hint": "Compare SENSOR_2 with a direct physical inspection.",
+      "hmi_buttons": [
+        "Repeat",
+        "Ignore",
+        "Abort"
+      ],
+      "twin_supported": true,
+      "reference_diagnosis": "Compare the synthetic sensor reading with the physical item.",
+      "reference_handling": "If the physical problem exists, correct it before Repeat; otherwise Ignore and Report in this simulation.",
+      "source_files": [],
+      "ground_truth": "unverified"
+    },
+    {
+      "id": "SYN-003",
+      "module": "SYN-CELL",
+      "error_code": 3,
+      "hmi_text": "Workpiece already occupied in the virtual cell.",
+      "hmi_hint": "Compare SENSOR_2 with a direct physical inspection.",
+      "hmi_buttons": [
+        "Repeat",
+        "Ignore",
+        "Abort"
+      ],
+      "twin_supported": true,
+      "reference_diagnosis": "Compare the synthetic sensor reading with the physical item.",
+      "reference_handling": "If the physical problem exists, correct it before Repeat; otherwise Ignore and Report in this simulation.",
+      "source_files": [],
+      "ground_truth": "unverified"
+    }
+  ]
+}

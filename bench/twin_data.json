@@ -1,0 +1,30 @@
+{
+  "basis": "fictional synthetic definitions",
+  "modules": {
+    "SYN-CELL": {
+      "full_name": "Fictional processing cell",
+      "states": [
+        {
+          "state": "S_FAULT",
+          "name": "SensFail"
+        }
+      ],
+      "io": [
+        {
+          "reference": "+SIM-SENSOR_1",
+          "address": "virtual_input_1",
+          "direction": "input",
+          "datatype": "Bool",
+          "description": "Synthetic pallet presence bit"
+        },
+        {
+          "reference": "+SIM-SENSOR_2",
+          "address": "virtual_input_2",
+          "direction": "input",
+          "datatype": "Bool",
+          "description": "Synthetic workpiece presence bit"
+        }
+      ]
+    }
+  }
+}
