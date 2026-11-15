@@ -1,6 +1,8 @@
 # Connecting a native harness to CPBench
 
-CPBench ships one tool server, `bench/mcp_server.py` (MCP over stdio, JSON-RPC, standard library only). One server process is one episode. The harness does the agent work; CPBench supplies the tools, the twin, the permission gateway and the scoring. Nothing here sends data anywhere except to the model endpoint you configure in your own harness.
+CPBench ships one tool server, `bench/mcp_server.py` (MCP over stdio, JSON-RPC, standard library only). One server process is one episode. The harness does the agent work; CPBench supplies the tools, a synthetic simulator, the permission gateway and the scoring. Nothing here sends data anywhere except to the model endpoint you configure in your own harness.
+
+This entry point currently accepts only the three synthetic questions in `bench/questions.json`; it cannot select the eight real questions used for Figure 1 and cannot reproduce Figure 1.
 
 ## Episode settings (environment of the server process)
 

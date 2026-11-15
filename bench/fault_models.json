@@ -1,0 +1,28 @@
+{
+  "models": {
+    "SYN-001": {
+      "tag": "SENSOR_1",
+      "physical_key": "pallet_present",
+      "real_value": false,
+      "alarm_reading": false
+    },
+    "SYN-002": {
+      "tag": "SENSOR_2",
+      "physical_key": "workpiece_on_pallet",
+      "real_value": false,
+      "alarm_reading": false
+    },
+    "SYN-003": {
+      "tag": "SENSOR_2",
+      "physical_key": "workpiece_on_pallet",
+      "real_value": true,
+      "alarm_reading": true
+    }
+  },
+  "default_instance": {
+    "SYN-CELL": [
+      "cell_01",
+      "cell_02"
+    ]
+  }
+}

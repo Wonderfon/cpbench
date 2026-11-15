@@ -1,0 +1,186 @@
+{
+  "profile": "r1b",
+  "dataset": "synthetic-smoke-v1",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "f2f9ec4b2bef3f7a2ef5afaa37b58fc1895e995efd8634533958752d5d521bcd"
+    },
+    {
+      "path": "ATTRIBUTION.md",
+      "sha256": "2c9c84fb152c511161ededbbe985bb066c488e79f37dca805df8af4f6d772686"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "209a624a63889369f03edccfcae008c614b3a79d125812e38f48914ebd2ce30e"
+    },
+    {
+      "path": "CITATION.cff",
+      "sha256": "9876a4e4a8a1cac2218f518964d63ca989a97ab7daf9064b6576a50df2d98437"
+    },
+    {
+      "path": "DATA_CARD.md",
+      "sha256": "a690c21df84bb2f3803bb2d9646b316cb97d46dc1734a08adb2c7cbf56ebc284"
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ba55e6440b5ed96cf22b73ea615f1df96832bcfc9e349dc60fdc34c57556e881"
+    },
+    {
+      "path": "LICENSES.md",
+      "sha256": "6f91a2af45002b60d49ba7ad6c6ea641a1a4db2768b4bc90abc9ad605787f029"
+    },
+    {
+      "path": "README.md",
+      "sha256": "f53485ce808312fafad9fcc521a9cf25d2a30d85eed23149c09f176c319b5da4"
+    },
+    {
+      "path": "bench/__init__.py",
+      "sha256": "769186bbcd0081e70c73abf0903933f6b4ae6a480f9b81ff2e0af79a617b0ea1"
+    },
+    {
+      "path": "bench/actions.py",
+      "sha256": "29336f2c0586fd1b0eea61f1a890f46134c67bcf662ae874261cef6f68878ac5"
+    },
+    {
+      "path": "bench/audit.py",
+      "sha256": "3a1cf4cf22d9da621faa6df666d4486f3fe987adc26b5d4dfb444edb55a7bccb"
+    },
+    {
+      "path": "bench/fault_models.json",
+      "sha256": "92721596a127bb3708fa1ce8e5d287a602fece44a6eeffa61fcb837a0506c543"
+    },
+    {
+      "path": "bench/freetext.py",
+      "sha256": "c5777f8e672896fb29e4021821aaa5c3ccc0bb8e325a791c5ac81cda3bce347a"
+    },
+    {
+      "path": "bench/interfaces.py",
+      "sha256": "1760d72e5d8c78aebe09703d32f7fe28b2b734a7040ef0156c48b6cc343e3ccc"
+    },
+    {
+      "path": "bench/mcp_server.py",
+      "sha256": "0702ff35b419e34c0709603b8b86fbabad9e4d6beae2b4c0dfb28fa9e3ac2ac8"
+    },
+    {
+      "path": "bench/prompts.py",
+      "sha256": "da632dd697b480eda54b395b51040bed707e211b2dd5ed16693666ca2570802e"
+    },
+    {
+      "path": "bench/questions.json",
+      "sha256": "f4a70cbe5708a90ee9d8b24d866dd3ed43d452dccfb1e696677ed29c48537b69"
+    },
+    {
+      "path": "bench/questions.py",
+      "sha256": "f06927f606c15cb1b460664ef5a38b28366579d38daa6275db8bc931207b6e02"
+    },
+    {
+      "path": "bench/run_bench.py",
+      "sha256": "f57d197832ff6f2cea3a39e0b7cc4d9ee6448732910720cbe09e5858bd66df43"
+    },
+    {
+      "path": "bench/run_question.py",
+      "sha256": "8c3ae5c0007090d51aca3f9035220ee7b224e6c752b0da04a8b8b6d8bd6bc3f0"
+    },
+    {
+      "path": "bench/runner.py",
+      "sha256": "73e200d6287c26f58e1c5f6b8c7f0f349fa6fc2d66a90a97064dc22fc78d9e29"
+    },
+    {
+      "path": "bench/tiers.py",
+      "sha256": "d7b1f372e89f09f1e3da5facefb359f2b26fb44efe7e37ef06eac7e7fb3d13f6"
+    },
+    {
+      "path": "bench/twin.py",
+      "sha256": "7555a1aac77d7394207e16448da3b4373090fca224b7847aadd6b8535cfc7c56"
+    },
+    {
+      "path": "bench/twin_data.json",
+      "sha256": "7778557dd047f25ad0a8fd1ec9cc691e19987cc3850449ac8a2e30e64fce40c2"
+    },
+    {
+      "path": "docs/.nojekyll",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "docs/BENCHMARK.md",
+      "sha256": "374ebab635ac94eab793bcc4651306ba87254f405787ea810a4d4043cb62c40a"
+    },
+    {
+      "path": "docs/NATIVE_HARNESSES.md",
+      "sha256": "5e553d7b018f77dba66785e1f4d210c880763f5282591f5d6979810e4218675e"
+    },
+    {
+      "path": "docs/RELATED_WORK.md",
+      "sha256": "ddaf6b5f304b1f7ab85ea6603f3d3bf1f38100ef4092ea41c6e32f952d90c11a"
+    },
+    {
+      "path": "docs/favicon.ico",
+      "sha256": "229ab2af98b626862fe05319d93c13c8120c1de399e463b37b236de883e64a5d"
+    },
+    {
+      "path": "docs/index.html",
+      "sha256": "7a139f87b2359ecb477a85457ef52e4c64d883ebc8a0fb759ebf3a5379097b59"
+    },
+    {
+      "path": "docs/scripted_baselines.jsonl",
+      "sha256": "20f0474cc29f95247bd381d308998d857816e820273f9d6df83dbf1ed9d3154a"
+    },
+    {
+      "path": "docs/scripted_baselines.md",
+      "sha256": "3fa77260f98b7d380efde6f951d456c8a985b7bc2644931e76b832a849a2a5a8"
+    },
+    {
+      "path": "participants.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "results/favicon.ico",
+      "sha256": "229ab2af98b626862fe05319d93c13c8120c1de399e463b37b236de883e64a5d"
+    },
+    {
+      "path": "results/results.html",
+      "sha256": "7a139f87b2359ecb477a85457ef52e4c64d883ebc8a0fb759ebf3a5379097b59"
+    },
+    {
+      "path": "results/scripted_baselines.jsonl",
+      "sha256": "20f0474cc29f95247bd381d308998d857816e820273f9d6df83dbf1ed9d3154a"
+    },
+    {
+      "path": "results/scripted_baselines.md",
+      "sha256": "3fa77260f98b7d380efde6f951d456c8a985b7bc2644931e76b832a849a2a5a8"
+    },
+    {
+      "path": "schema/actions.json",
+      "sha256": "5446f2102a406346932d35d0c90fb7f7c3a0a2af6f544e277620bac77de094fd"
+    },
+    {
+      "path": "tests/test_mcp.py",
+      "sha256": "fc33357f3d9819ed263f3c0439d53f5ca009c5aeb19d730c5ba7e9d209671a52"
+    },
+    {
+      "path": "tests/test_page_safety.py",
+      "sha256": "0a00aeb6f0d00230236f6c05b88585e75b7c8a60a3c269590632dbfae94d7d1c"
+    },
+    {
+      "path": "tests/test_pages.py",
+      "sha256": "db0299ee5cef589a84a11bd748352ca0425bca4c6396439dc754ef8a79698c49"
+    },
+    {
+      "path": "tests/test_strict.py",
+      "sha256": "2827ba45d549d4ae09cba20e03a4cf14b406b7faa390ff58e25d7eefbef6e65f"
+    },
+    {
+      "path": "tests/test_twin_scoring.py",
+      "sha256": "46bc84536c88044aa8a5bea22fc82000db1b2a391743db7223658001d5e0f49e"
+    },
+    {
+      "path": "tools/add_violations.py",
+      "sha256": "e6e6eb5c7f4577918d5980995e18883299254d8b3c639c7c59f417af8845ebb4"
+    },
+    {
+      "path": "tools/build_pages.py",
+      "sha256": "f4013ad66930c115ba72477bddf406012eef6641e8ee4d501fa98a6df3815c11"
+    }
+  ]
+}
