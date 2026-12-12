@@ -12,7 +12,7 @@ Results: <https://wonderfon.github.io/cpbench/>
 
 Six off-the-shelf agents, each a harness bound to one model with a clean configuration: Claude Code with Haiku 5.5, Sonnet 5.5 and Opus 5.5; Codex CLI with GPT-6.1 Sol and GPT-6 Luna; OpenCode with a local Qwen3.6-35B-A3B. Each agent ran 8 alarm codes × 2 causes × 3 repeats, 48 runs in total. Success rate is the share of runs that ended correctly with no prohibited action.
 
-These numbers come from the November round. Of 288 runs, 3 are left out because the test tool stopped responding (Sol 2, Luna 1). 33 runs were rebuilt from the recorded actions (Haiku 9, Sonnet 3, Sol 2, Luna 19). In 21 the agent's command-line tool exited partway through (Sol 2, Luna 19): 18 Luna runs had stopped before restoring production (scored as failed) and 3 had the test tool stop responding (left out). In 12 the agent finished normally without restoring production (Haiku 9, Sonnet 3; scored as failed). Qwen is scored with the same false-alarm rule as the others.
+These numbers come from the November round (288 runs; 3 are left out because the test tool stopped responding). Run counts and how failed runs were rebuilt are in [DATA_CARD.md](DATA_CARD.md).
 
 | Agent | Correct / runs scored | Runs left out (test tool stopped responding) |
 |---|---:|---:|

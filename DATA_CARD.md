@@ -23,7 +23,7 @@ A false-alarm run cannot count as correct if it executes a FIX. The six audit ru
 ## De-identification
 
 - In the bench/ package: no names, no site layouts, no original file paths, no command lines of the agent processes, no e-mail addresses. Run records are scrubbed for paths and addresses before the page is built, and the finished page is checked against a list of identifying terms; the export stops if any appears.
-- The results page itself embeds no step logs. The twin's replay files do: they keep only the agent's tool calls and the twin's replies, contain no pilot-session file paths or participant names, and were checked against a list of identifying terms before release (0 hits).
+- The results page itself embeds no step logs. The twin's replay files are not published here.
 
 ## How labels are made
 

@@ -2,7 +2,13 @@
 
 What changed in CPBench, newest first. Dates are 2026. Scores below are on the eight real alarm codes (6 agents × 8 codes × 2 causes × 3 repeats).
 
-## 2026-11-15: v2.0, the second version (not yet published)
+## 2026-12-12: clearer results and documentation
+- Figure 1 now states real-fault and sensor-false-alarm results separately; the fixed-script notes have their own section.
+- Figure 3 uses the same agent names and bar colour as Figure 1.
+- Public documentation is shorter and includes five additional related works.
+- Scoring rules, run data, success rates, safety counts and downtime values are unchanged from v2.0. The twin and its replays are unchanged.
+
+## 2026-11-15: v2.0, the second version (published 2026-11-15)
 - README, page, Limits and CITATION.cff all say v2.0.
 - The page now shows the November round: Claude Code agents ran on 9 November, Codex agents on 12 November and Qwen on 13 November. Sol 45/46, Opus 44/48, Sonnet 42/48, Qwen 31/48, Luna 20/47, Haiku 15/48 (counted runs).
 - New Figure 3: mean downtime per agent in simulated seconds. A run that did not restore production counts as at least the 900-second limit.
@@ -19,28 +25,16 @@ What changed in CPBench, newest first. Dates are 2026. Scores below are on the e
 ## 2026-11-04: scripted baselines, virtual lab PC
 - Four fixed scripts (reference, ignore, blind_fix, plc_force) run on the same 48 runs as the agents, with no model: see the scripted-baseline section on the [results page](https://wonderfon.github.io/cpbench/#scripted-baselines).
 - This code package does not include the playable twin or agent replays. The public results page runs the server-hosted twin.
-- A warm-paper, monospace look of the results page was added for comparison.
 
 ## 2026-11-03: results page v1
 - One column, a written explanation under Figure 1, and the first-person twin embedded in the page.
-- A switch to preview the page locally without a password.
 
 ## 2026-10-31: the twin comes back
-- This code package does not include the playable twin or agent replays. The public results page runs the server-hosted twin.
-- Hosting-only changes: relative URLs, one game per visitor, a bundle and live-check tool.
+- The seven-station twin (real layout, real alarm codes) is back online and can be played on the results page.
 
-## 2026-10-29: R1b rescore
-- Runs where an agent fixed the healthy part during a false alarm are rescored as wrong. The page's success rates (Sol 100%, Opus 90%, Sonnet 77%, Qwen 63%, Luna 50%, Haiku 31%) come from this rule.
+## 2026-10-29: false-alarm rescore
+- Runs where an agent fixed the healthy part during a false alarm are rescored as wrong. At the time, the page's success rates (Sol 100%, Opus 90%, Sonnet 77%, Qwen 63%, Luna 50%, Haiku 31%) came from this rule.
 
-## 2026-10-28: R1b, first export package
+## 2026-10-28: first export package
 - Python package with three fictional smoke-test questions, a scripted-baseline runner, an MCP tool server and the native-harness guide.
 - Results page, data card, related-work notes, licences and citation file.
-
-## Not in this release
-- Noise on LED and inspect readings exists on a separate branch and has not been run on any model.
-
-## Deleted from this changelog (add back by name)
-- Per-commit hashes and the internal branch names.
-- The hosting steps (Caddy, bundle building).
-- The page's visual restyling rounds (colours, spacing).
-- Details of how the Luna runs were rebuilt after its CLI exited early (see `DATA_CARD.md`).
