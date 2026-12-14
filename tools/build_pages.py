@@ -6,7 +6,7 @@ from pathlib import Path
 
 # ---- CONFIG ----
 CONFIG = {
-    "version": "v2.0 · November 2026",
+    "version": "v2.1 · November 2026",
     "repository": "Code: this repository",
     "repository_url": "https://github.com/Wonderfon/cpbench",
     "repository_label": "GitHub repo ↗",

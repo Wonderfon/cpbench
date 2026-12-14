@@ -2,7 +2,12 @@
 
 What changed in CPBench, newest first. Dates are 2026. Scores below are on the eight real alarm codes (6 agents × 8 codes × 2 causes × 3 repeats).
 
-## 2026-12-12: clearer results and documentation
+## 2026-12-14: hosted replays and page labels (v2.1)
+- The server-hosted twin offers November replays for five agents and 48 Qwen replays from a December rerun, labelled separately from Figure 1. The downloadable package still excludes the twin and replay files.
+- Page and README release labels now match v2.1; fixed-script notes use the same full width as the chart cards.
+- The page explains Repeat and Ignore for now, states 48 runs per agent near the title, and clarifies that it uses a software twin of a real assembly line. The question heading and all scores are unchanged.
+
+## 2026-12-12: clearer results and documentation (v2.1)
 - Figure 1 now states real-fault and sensor-false-alarm results separately; the fixed-script notes have their own section.
 - Figure 3 uses the same agent names and bar colour as Figure 1.
 - Public documentation is shorter and includes five additional related works.

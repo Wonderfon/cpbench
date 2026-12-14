@@ -3,7 +3,7 @@
 CPBench evaluates AI agents on triage problems from a real production line: real alarm codes, replayed in a digital twin, with expert-verified fixes.
 
 <!-- release -->
-v2.0 · November 2026 · Code: this repository
+v2.1 · November 2026 · Code: this repository
 
 Results: <https://wonderfon.github.io/cpbench/>
 <!-- /release -->

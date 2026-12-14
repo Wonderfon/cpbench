@@ -1,4 +1,6 @@
 """The published static page and the local results copy stay aligned."""
+import hashlib
+import json
 import re
 import unittest
 from html.parser import HTMLParser
@@ -24,6 +26,22 @@ class Links(HTMLParser):
 
 
 class PagesTests(unittest.TestCase):
+    def test_release_keeps_scores_and_public_package_scope(self):
+        page = (ROOT / "docs/index.html").read_text(encoding="utf-8")
+        data = re.search(r'<script id="data" type="application/json">(.*?)</script>', page, re.S)[1]
+        self.assertEqual(hashlib.sha256(data.encode("utf-8")).hexdigest(),
+                         "4b2abdbd4e5c1bf355b8db48084e953dbf0bd7229c5c12e306c82214401746c1")
+        self.assertIn('How do mainstream AI agents perform on fault triage in a real production line?', page)
+        self.assertIn(CONFIG["version"].split(" · ")[0],
+                      (ROOT / "CHANGELOG.md").read_text(encoding="utf-8").split("\n## ")[1])
+        manifest = json.loads((ROOT / "EXPORT_MANIFEST.json").read_text(encoding="utf-8"))
+        for entry in manifest["files"]:
+            with self.subTest(path=entry["path"]):
+                self.assertNotIn(entry["path"].split("/")[0], ("twin", "deploy"))
+                blob = (ROOT / entry["path"]).read_bytes()
+                self.assertEqual(hashlib.sha256(blob).hexdigest(), entry["sha256"])
+                self.assertEqual(len(blob), entry["bytes"])
+
     def test_static_copy_matches_the_published_page_contract(self):
         page = (ROOT / "results/results.html").read_text(encoding="utf-8")
         readme = (ROOT / "README.md").read_text(encoding="utf-8")
